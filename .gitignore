@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.DS_Store
+
+# Audio Files (Generated & Source)
+*.wav
+*.mp3
+*.aiff
+*.flac
+*.ogg
+*.m4a
+
+# Project Internal Data
+.audiover/
+output/
+temp/
