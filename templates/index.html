@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remix Readiness Tool</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app"></div>
+
+    <!-- Preact + HTM -->
+    <script type="module">
+        import { h, render, Component } from 'https://unpkg.com/preact?module';
+        import htm from 'https://unpkg.com/htm?module';
+    
+        // Initialize htm with Preact
+        const html = htm.bind(h);
+        
+        // Export for app.js
+        window.html = html;
+        window.Component = Component;
+        window.render = render;
+        window.h = h;
+    </script>
+    <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
